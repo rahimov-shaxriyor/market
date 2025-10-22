@@ -1,0 +1,1 @@
+export const URL = "https://jsonbek.uz/api/products?style=comedy"

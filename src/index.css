@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme{
+    --color-primary: #DE3163;
+    --color-primary-hover: #B32750;
+}
+
+@layer base{
+    body{
+        @apply min-h-screen
+    }
+    #root{
+        @apply min-h-screen flex flex-col
+    }
+}
+
+@layer components{
+    button{
+        @apply cursor-pointer
+    }
+    .btn-hover-gray{
+        @apply px-[.4375rem] py-[.3125rem] rounded-[.3125rem] flex items-center gap-[.625rem] hover:bg-gray-200
+    }
+    .add-btn{
+        @apply bg-primary p-[.3125rem] text-white rounded-[.5rem] flex items-center justify-center gap-[.625rem] hover:bg-primary-hover
+    }
+    .plus-minus{
+        @apply flex justify-between items-center bg-gray-200 p-[.3125rem] rounded-[.5rem]
+    }
+}
+
+@layer utilities{
+    .container{
+        @apply mx-auto px-[.625rem] max-w-[87.5rem]
+    }
+}
